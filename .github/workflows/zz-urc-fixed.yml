@@ -1,0 +1,16 @@
+name: zz-urc-fixed
+on:
+  workflow_dispatch:
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: MetaMask/github-tools/.github/actions/update-release-changelog@a3206aa8888c2b035fb2b29619e998945e6d1dc0
+        with:
+          release-branch: release/199.1.0
+          platform: mobile
+          repository-url: https://github.com/consensys-test/metamask-mobile-howard
+          github-token: ${{ secrets.GITHUB_TOKEN }}
