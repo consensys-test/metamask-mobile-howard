@@ -3,7 +3,8 @@
     {
       "name": "Appium Smoke Tests (Android) / appium-android-smoke (SmokeWalletPlatform, wallet-platform, 1, 1) / appium-wallet-platform-android-smoke-1",
       "failThrough": 1,
-      "message": "ETIMEDOUT talking to the runner"
+      "message": "ETIMEDOUT talking to the runner",
+      "sleepAfter": 240
     }
   ]
 }
