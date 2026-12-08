@@ -8,7 +8,7 @@ jobs:
       contents: write
       pull-requests: write
     steps:
-      - uses: MetaMask/github-tools/.github/actions/update-release-changelog@a3206aa8888c2b035fb2b29619e998945e6d1dc0
+      - uses: MetaMask/github-tools/.github/actions/update-release-changelog@67665a5029fa7a3b5bd58d88ef11f0843eb465ef
         with:
           release-branch: release/199.1.0
           platform: mobile
