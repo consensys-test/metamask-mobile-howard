@@ -95,6 +95,9 @@ jobs:
       cancel-in-progress: false
     permissions:
       actions: write
+      # Read-only: the classifier lists job annotations. Without it the call can fail
+      # silently and source-file annotations stop marking failures deterministic.
+      checks: read
       contents: read
       pull-requests: write
     env:
