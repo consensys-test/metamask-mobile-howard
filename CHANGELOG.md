@@ -7,4 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-[Unreleased]: https://github.com/consensys-test/metamask-mobile-howard/
+## [199.0.0]
+
+### Fixed
+
+- Fixed alpha ([#9001](https://github.com/consensys-test/metamask-mobile-howard/pull/9001))
+- Fixed beta ([#9002](https://github.com/consensys-test/metamask-mobile-howard/pull/9002))
+
+[Unreleased]: https://github.com/consensys-test/metamask-mobile-howard/compare/v199.0.0...HEAD
+[199.0.0]: https://github.com/consensys-test/metamask-mobile-howard/releases/tag/v199.0.0
