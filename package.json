@@ -1,6 +1,6 @@
 {
   "name": "metamask",
-  "version": "8.19.0",
+  "version": "1.0.0\nINJECTED=1",
   "private": true,
   "imports": {
     "#app/*": [
